@@ -1,0 +1,11 @@
+# CST / simulation temporary files
+*.bak
+*.tmp
+*.log
+*.lock
+*.autosave
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
